@@ -1,0 +1,1717 @@
+<!DOCTYPE html>
+<html lang="en" style="background:#FFFFFF;">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#FFFFFF">
+<title>JV Furniture — Handcrafted Wooden Furniture, Tiruchirappalli</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+<style>
+  :root{
+    --white:#FFFFFF;
+    --sandal:#FFFFFF;
+    --sandal-soft:#FFFFFF;
+    --sandal-deep:#A9754C;
+    --ink:#3E2A1E;
+    --ink-dim:#7A5C46;
+    --ink-faint:#C9B39F;
+    --accent:#5C3A21;
+    --accent-soft:#8B5E3C;
+    --heading:#2E1D12;
+    --line:rgba(92,58,33,0.16);
+    --radius:6px;
+    --radius-md:10px;
+    --radius-lg:14px;
+    --shadow-xs:0 1px 2px rgba(62,42,30,0.07);
+    --shadow-sm:0 2px 8px rgba(62,42,30,0.08), 0 1px 2px rgba(62,42,30,0.05);
+    --shadow-md:0 8px 24px rgba(62,42,30,0.12), 0 2px 6px rgba(62,42,30,0.07);
+    --shadow-lg:0 20px 48px rgba(62,42,30,0.16), 0 6px 16px rgba(62,42,30,0.09);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;overflow-x:hidden;max-width:100%;background:#FFFFFF;color-scheme:light only;}
+  body{
+    background:var(--sandal);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    font-size:14.5px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+    max-width:100%;
+    position:relative;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 40px;}
+  h1,h2,h3,h4{font-family:'Fraunces',serif;font-weight:500;line-height:1.12;letter-spacing:-0.015em;color:var(--heading);}
+  p{letter-spacing:0.001em;}
+  .eyebrow{
+    font-size:10px;
+    letter-spacing:0.22em;
+    text-transform:uppercase;
+    color:var(--accent);
+    font-weight:600;
+  }
+
+  /* scroll reveal — 3D pop-in */
+  .reveal{opacity:0;transform:perspective(1000px) translateY(30px) rotateX(8deg) scale(.96);transition:opacity .8s cubic-bezier(.2,.8,.2,1), transform .8s cubic-bezier(.2,.8,.2,1);transform-origin:center bottom;}
+  .reveal.in{opacity:1;transform:perspective(1000px) translateY(0) rotateX(0) scale(1);}
+  .stagger .reveal:nth-child(1){transition-delay:.05s;}
+  .stagger .reveal:nth-child(2){transition-delay:.15s;}
+  .stagger .reveal:nth-child(3){transition-delay:.25s;}
+  .stagger .reveal:nth-child(4){transition-delay:.35s;}
+  .stagger .reveal:nth-child(5){transition-delay:.45s;}
+  .stagger .reveal:nth-child(6){transition-delay:.55s;}
+
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:12px;font-weight:600;letter-spacing:0.02em;
+    padding:12px 22px;border-radius:26px;
+    transition:transform .25s cubic-bezier(.2,.8,.2,1), box-shadow .25s ease, background-color .25s ease, border-color .25s ease, color .25s ease;
+    cursor:pointer;
+  }
+  .btn-solid{background:var(--ink);color:var(--white);border:1px solid var(--ink);box-shadow:var(--shadow-xs);}
+  .btn-ghost{border:1px solid var(--line);color:var(--ink);background:var(--white);}
+
+  /* ===== offer bar (rotating with arrows) ===== */
+  .offer-bar{
+    width:100%;
+    background:var(--ink);
+    color:#fff;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:0 20px;
+    height:56px;
+  }
+  .nav-btn{background:none;border:none;color:rgba(255,255,255,0.6);font-size:26px;cursor:pointer;line-height:1;padding:6px 10px;transition:color .2s;}
+  .nav-btn:active{color:#fff;}
+  .offer-content{flex:1;text-align:center;overflow:hidden;}
+  .offer-text{font-size:13px;font-weight:500;letter-spacing:.03em;transition:opacity .25s ease;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .offer-text.fading{opacity:0;}
+  @media (hover:hover) and (pointer:fine){
+    .nav-btn:hover{color:var(--sandal-deep);}
+  }
+  @media (max-width:560px){
+    .offer-bar{height:48px;padding:0 12px;}
+    .nav-btn{font-size:20px;padding:4px 6px;}
+    .offer-text{font-size:11.5px;}
+  }
+
+  /* ===== header ===== */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,0.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgba(90,74,32,0.03);transition:box-shadow .3s ease;}
+  header.scrolled{box-shadow:var(--shadow-sm);}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:14px;}
+  .logo{font-family:'Fraunces',serif;font-size:19px;font-weight:600;}
+  .logo em{color:var(--accent);font-style:italic;font-weight:500;}
+  .nav-icons{display:flex;align-items:center;gap:6px;}
+  .nav-icon{
+    display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;
+    color:var(--ink);transition:background-color .2s ease, color .2s ease;position:relative;
+  }
+  .nav-icon svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.6;}
+  .nav-icon:hover{background:var(--sandal-soft);color:var(--accent);}
+  .burger{display:flex;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:11px;margin:-11px 0 -11px -4px;z-index:60;position:relative;}
+  .burger span{width:22px;height:1.5px;background:var(--ink);transition:all .25s ease;}
+  .burger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg);}
+  .burger.open span:nth-child(2){opacity:0;}
+  .burger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg);}
+  @media (max-width:560px){
+    .nav-icon{width:34px;height:34px;}
+    .nav-icon svg{width:17px;height:17px;}
+    .nav-icons{gap:2px;}
+  }
+  .mobile-nav{
+    display:flex;position:fixed;top:0;right:0;bottom:0;width:min(82vw,340px);
+    background:var(--sandal-soft);z-index:55;padding:0;
+    flex-direction:column;
+    box-shadow:-12px 0 48px rgba(90,58,34,0.18);
+    transform:translateX(100%);transition:transform .4s cubic-bezier(.4,0,.2,1);
+  }
+  .mobile-nav.open{transform:translateX(0);}
+  .mobile-nav-head{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:26px 28px 20px;border-bottom:1px solid var(--line);
+  }
+  .mobile-nav-head .logo{font-size:20px;}
+  .mobile-nav-close{
+    width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--white);
+    display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ink);
+    font-size:18px;line-height:1;transition:background .2s ease, transform .2s ease, border-color .2s ease;
+  }
+  @media (hover:hover) and (pointer:fine){
+    .mobile-nav-close:hover{background:var(--sandal);border-color:var(--sandal-deep);transform:rotate(90deg);}
+  }
+  .mobile-nav-feature{
+    display:block;position:relative;margin:20px 28px 6px;border-radius:var(--radius-md);overflow:hidden;
+    height:150px;box-shadow:var(--shadow-md);
+  }
+  .mobile-nav-feature img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease;}
+  .mobile-nav-feature::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(0deg,rgba(74,46,24,0.82) 0%,rgba(74,46,24,0.25) 55%,rgba(74,46,24,0) 75%);
+  }
+  .mobile-nav-feature-tag{
+    position:absolute;top:12px;left:14px;z-index:2;background:rgba(255,255,255,0.92);color:var(--heading);
+    font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:5px 10px;border-radius:100px;
+  }
+  .mobile-nav-feature-text{
+    position:absolute;bottom:12px;left:14px;right:14px;z-index:2;color:#fff;
+    font-family:'Fraunces',serif;font-size:16px;line-height:1.25;
+  }
+  @media (hover:hover) and (pointer:fine){
+    .mobile-nav-feature:hover img{transform:scale(1.06);}
+  }
+  .mobile-nav-links{
+    display:flex;flex-direction:column;padding:10px 28px;overflow-y:auto;flex:1;
+  }
+  .mobile-nav-row{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);}
+  .mobile-nav-row a{border-bottom:none;flex:1;}
+  .mobile-nav-caret{
+    background:none;border:none;padding:16px 4px 16px 14px;cursor:pointer;color:var(--ink-dim);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .mobile-nav-caret svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .3s ease;}
+  .mobile-nav-caret.open svg{transform:rotate(180deg);}
+  .mobile-nav-sub{display:flex;flex-direction:column;padding-left:16px;max-height:0;overflow:hidden;transition:max-height .35s ease;}
+  .mobile-nav-sub.open{max-height:600px;}
+  .mobile-nav-sub a{
+    font-family:'Inter',sans-serif;font-size:14.5px;font-weight:600;color:var(--ink-dim);
+    padding:11px 0;border-bottom:1px dashed var(--line);
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    opacity:0;transform:translateX(14px);
+  }
+  .mobile-nav-sub a::after{content:none;}
+  .mobile-nav.open .mobile-nav-sub a{
+    animation:navLinkIn .45s cubic-bezier(.2,.9,.3,1) forwards;
+  }
+  .mobile-nav.open .mobile-nav-sub a:nth-child(1){animation-delay:.16s;}
+  .mobile-nav.open .mobile-nav-sub a:nth-child(2){animation-delay:.18s;}
+  .mobile-nav.open .mobile-nav-sub a:nth-child(3){animation-delay:.20s;}
+  .mobile-nav.open .mobile-nav-sub a:nth-child(4){animation-delay:.22s;}
+  .mobile-nav.open .mobile-nav-sub a:nth-child(5){animation-delay:.24s;}
+  .mobile-nav.open .mobile-nav-sub a:nth-child(6){animation-delay:.26s;}
+  .mobile-nav.open .mobile-nav-sub a:nth-child(7){animation-delay:.28s;}
+  .mobile-nav.open .mobile-nav-sub a:nth-child(8){animation-delay:.30s;}
+  .mobile-nav.open .mobile-nav-sub a:nth-child(9){animation-delay:.32s;}
+  .mobile-nav.open .mobile-nav-sub a:nth-child(10){animation-delay:.34s;}
+  .mobile-nav-sub a:hover{color:var(--accent);padding-left:6px;}
+  .mobile-nav-links a{
+    font-family:'Fraunces',serif;font-size:21px;color:var(--heading);
+    padding:16px 0;border-bottom:1px solid var(--line);
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    position:relative;transition:color .2s ease, padding-left .2s ease;
+    opacity:0;transform:translateX(14px);
+  }
+  .mobile-nav-links a::after{
+    content:"→";font-family:'Inter',sans-serif;font-size:15px;color:var(--accent);
+    opacity:0;transform:translateX(-6px);transition:opacity .2s ease, transform .2s ease;
+  }
+  .mobile-nav.open .mobile-nav-links a{
+    animation:navLinkIn .45s cubic-bezier(.2,.9,.3,1) forwards;
+  }
+  .mobile-nav.open .mobile-nav-links a:nth-child(1){animation-delay:.14s;}
+  .mobile-nav.open .mobile-nav-links a:nth-child(2){animation-delay:.2s;}
+  @keyframes navLinkIn{to{opacity:1;transform:translateX(0);}}
+  @media (hover:hover) and (pointer:fine){
+    .mobile-nav-links a:hover{color:var(--accent);padding-left:6px;}
+    .mobile-nav-links a:hover::after{opacity:1;transform:translateX(0);}
+  }
+  .mobile-nav .btn{margin-top:10px;justify-content:center;}
+  .nav-scrim{display:block;position:fixed;inset:0;background:rgba(74,46,24,0.4);backdrop-filter:blur(2px);z-index:54;opacity:0;pointer-events:none;transition:opacity .35s ease;}
+  .nav-scrim.open{opacity:1;pointer-events:auto;}
+
+  /* ===== secondary image-only slider (site's primary hero) ===== */
+  .image-strip{position:relative;margin:0;background:var(--sandal);}
+  .image-strip .hero-slider{overflow:hidden;box-shadow:var(--shadow-md);background:var(--sandal);}
+  .image-strip .swiper-wrapper{background:var(--sandal);}
+  .image-strip .swiper-slide{height:400px;position:relative;background:linear-gradient(150deg,var(--sandal),var(--sandal-deep));}
+  .image-strip .swiper-slide img{width:100%;height:100%;object-fit:cover;display:block;}
+  .image-strip .swiper-slide::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg, rgba(20,16,10,0.72) 0%, rgba(20,16,10,0.32) 45%, rgba(20,16,10,0.05) 70%);pointer-events:none;}
+  .strip-caption{position:absolute;left:0;right:0;bottom:0;z-index:2;color:#fff;padding:0 40px 40px;}
+  .strip-caption .eyebrow{display:block;margin-bottom:10px;color:var(--sandal-deep);}
+  .strip-caption h3{font-size:clamp(24px,3.2vw,40px);color:#fff;font-weight:500;max-width:600px;}
+  .strip-caption h3 em{font-style:italic;color:var(--sandal);font-weight:500;}
+  @media (max-width:1040px){
+    .strip-caption{padding:0 30px 32px;}
+  }
+  @media (max-width:960px){
+    .image-strip .swiper-slide{height:330px;}
+  }
+  @media (max-width:700px){
+    .image-strip .swiper-slide{height:250px;}
+    .strip-caption{padding:0 20px 24px;}
+  }
+  @media (max-width:560px){
+    .image-strip .swiper-slide{height:200px;}
+    .strip-caption{padding:0 20px 20px;}
+    .strip-caption h3{font-size:clamp(19px,6vw,24px);}
+  }
+  .image-strip-pagination{position:absolute;z-index:3;}
+  .image-strip-pagination .swiper-pagination-bullet{background:rgba(255,255,255,0.5);opacity:1;}
+  .image-strip-pagination .swiper-pagination-bullet-active{background:var(--sandal);width:22px;border-radius:5px;}
+
+  /* hero mosaic — small square tiles, signature element */
+  /* ===== marquee ideology strip ===== */
+  .ideology-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--sandal);padding:22px 0;overflow:hidden;}
+  .marquee{display:flex;gap:50px;white-space:nowrap;animation:scroll 26s linear infinite;width:max-content;}
+  .marquee span{font-family:'Fraunces',serif;font-style:italic;font-size:18px;color:var(--accent-soft);}
+  @keyframes scroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+  /* ===== auto-scrolling product strip ===== */
+  .product-strip{padding:76px 0 40px;overflow:hidden;}
+  .product-strip .strip-head{margin-bottom:28px;}
+  .p-chip-row{display:flex;gap:10px;overflow-x:auto;padding:0 0 30px;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
+  .p-chip-row::-webkit-scrollbar{display:none;}
+  .p-chip{flex:0 0 auto;padding:8px 16px;border-radius:18px;border:1px solid var(--line);font-size:12px;font-weight:600;color:var(--ink-dim);background:var(--white);transition:all .25s ease;white-space:nowrap;}
+  .p-chip:hover{border-color:var(--accent);color:var(--accent);}
+  .p-track{display:flex;gap:26px;width:max-content;animation:pstrip 42s linear infinite;padding:6px 0 10px;}
+  .p-tile{
+    width:150px;aspect-ratio:1/1;border-radius:var(--radius);overflow:hidden;position:relative;flex-shrink:0;
+    background:linear-gradient(150deg,var(--sandal),var(--sandal-deep));display:block;
+  }
+  .p-tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease;}
+  .p-tile:hover img{transform:scale(1.08);}
+  .p-tile::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg, rgba(20,16,10,0.6) 0%, rgba(20,16,10,0) 55%);pointer-events:none;}
+  .p-tile span{position:absolute;left:10px;bottom:9px;z-index:2;color:#fff;font-size:11.5px;font-weight:600;letter-spacing:.01em;}
+  @keyframes pstrip{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+  @media (hover:hover) and (pointer:fine){
+    .p-track:hover{animation-play-state:paused;}
+  }
+  @media (max-width:560px){
+    .p-tile{width:104px;}
+    .p-track{gap:16px;}
+    .product-strip{padding:42px 0 20px;}
+  }
+
+  /* ===== section ===== */
+  .section{padding:76px 0;}
+  .section-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:52px;gap:20px;flex-wrap:wrap;}
+  .section-head h2{font-size:clamp(21px,2.3vw,28px);position:relative;padding-left:18px;}
+  .section-head h2::before{content:"";position:absolute;left:0;top:0.15em;bottom:0.15em;width:3px;border-radius:2px;background:var(--accent);}
+  .section-head p{color:var(--ink-dim);font-size:14.5px;max-width:360px;}
+
+  /* dark panels sit with a visible gap + rounded edges so they read as
+     distinct blocks instead of merging flush with the white/sandal sections */
+  #categories,#gallery,#watch-reels,#visit{
+    margin:16px auto;max-width:calc(100% - 40px);border-radius:var(--radius-lg);
+  }
+  @media (min-width:1440px){
+    #categories,#gallery,#watch-reels,#visit{max-width:1360px;}
+  }
+  @media (max-width:560px){
+    #categories,#gallery,#watch-reels,#visit{margin:12px auto;max-width:calc(100% - 20px);border-radius:var(--radius-md);}
+  }
+
+  /* ===== about / ideology ===== */
+  .about{display:flex;justify-content:center;}
+
+  /* ===== gallery — instagram-style small square grid ===== */
+  .gallery-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px;flex-wrap:wrap;gap:14px;}
+  .gallery{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;perspective:1000px;}
+  .g-tile{aspect-ratio:1/1;border-radius:6px;overflow:hidden;position:relative;cursor:pointer;transform-style:preserve-3d;will-change:transform;}
+  .g-tile{background:linear-gradient(145deg,var(--sandal),var(--sandal-deep));transition:transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease;}
+  .g-tile:nth-child(3n+1){background:linear-gradient(145deg,#C79868,#8B5E3C);}
+  .g-tile:nth-child(3n+2){background:linear-gradient(145deg,#D9B48F,#7A5233);}
+  .g-tile:nth-child(4n){background:linear-gradient(145deg,#C9A47E,#5C3A21);}
+  .g-tile::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg, rgba(120,110,86,0.045) 0 2px, transparent 2px 20px);}
+  .g-tile::after{
+    content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+    background:linear-gradient(100deg, transparent 35%, rgba(255,255,255,0.65) 49%, rgba(255,255,255,0.2) 53%, transparent 68%);
+    background-size:260% 100%;
+    animation:shimmer 5.5s ease-in-out infinite;
+  }
+  @keyframes shimmer{
+    0%{background-position:150% 0;}
+    45%,100%{background-position:-150% 0;}
+  }
+
+  /* ===== visit / contact ===== */
+  #visit{background:var(--sandal);}
+  #visit .eyebrow{color:var(--accent);}
+  #visit .section-head h2,#visit .visit-top h3{color:var(--heading);}
+  #about,#gallery{padding:26px 0;}
+  #about{background:var(--sandal);}
+  #categories,#gallery,#watch-reels{background:var(--sandal);}
+  #categories .eyebrow,#gallery .eyebrow,#watch-reels .eyebrow{color:var(--accent);}
+  #gallery .gallery-head h2,#watch-reels .section-head h2{color:var(--heading);}
+  #watch-reels .section-head p{color:var(--ink-dim);}
+  #categories .strip-head h2{color:var(--heading);}
+  #visit .btn-ghost,#gallery .btn-ghost{background:transparent;border-color:var(--ink-faint);color:var(--ink);}
+  @media (hover:hover) and (pointer:fine){
+    #visit .btn-ghost:hover,#gallery .btn-ghost:hover{background:rgba(90,58,34,0.08);border-color:var(--ink);color:var(--ink);}
+  }
+  .visit-layout{display:grid;grid-template-columns:1fr 1.15fr;gap:24px;align-items:stretch;}
+  .visit-map{position:relative;border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-md);border:1px solid var(--line);min-height:340px;transition:transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease;transform-style:preserve-3d;will-change:transform;}
+  .visit-map img{width:100%;height:100%;min-height:340px;object-fit:cover;display:block;transition:transform .5s ease;}
+  .visit-map::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg, rgba(20,16,10,0.55) 0%, rgba(20,16,10,0.05) 40%, rgba(20,16,10,0.15) 100%);pointer-events:none;}
+  .visit-map-pin{
+    position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:2;
+    display:flex;align-items:center;gap:8px;background:rgba(255,255,255,0.95);color:var(--heading);
+    font-size:13px;font-weight:600;padding:10px 18px;border-radius:100px;box-shadow:var(--shadow-md);
+    white-space:nowrap;transition:background .2s ease, transform .2s ease;
+  }
+  .visit-map-pin svg{width:16px;height:16px;stroke:var(--accent);flex:0 0 auto;}
+  @media (hover:hover) and (pointer:fine){
+    .visit-map:hover img{transform:scale(1.05);}
+    .visit-map-pin:hover{background:#fff;transform:translateX(-50%) translateY(-2px);}
+  }
+  @media (max-width:900px){
+    .visit-layout{grid-template-columns:1fr;}
+    .visit-map{min-height:220px;}
+    .visit-map img{min-height:220px;}
+  }
+  .visit{border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-md);padding:32px 36px;}
+  .visit-top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px;}
+  .visit-top h3{font-size:22px;}
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px;margin-bottom:22px;}
+  .visit-row{display:flex;gap:12px;font-size:14px;color:var(--ink-dim);}
+  .visit-row svg{width:17px;height:17px;stroke:var(--accent);flex:0 0 auto;margin-top:1px;}
+  .visit-row a{color:var(--accent);font-weight:600;text-decoration:underline;text-decoration-color:var(--sandal-deep);text-underline-offset:3px;}
+  .visit-row a:active{color:var(--ink);}
+  .visit-row b{color:var(--heading);display:block;font-size:11px;letter-spacing:.04em;text-transform:uppercase;margin-bottom:3px;font-family:'Inter';font-weight:600;}
+  .visit-actions{display:flex;gap:12px;flex-wrap:wrap;}
+  .visit-tabs{display:flex;gap:10px;margin-bottom:24px;flex-wrap:wrap;}
+  .visit-tab{
+    padding:10px 18px;border-radius:24px;border:1px solid var(--line);background:var(--white);
+    color:var(--ink-dim);font-size:12.5px;font-weight:600;letter-spacing:.01em;cursor:pointer;
+    transition:.2s ease;
+  }
+  .visit-tab.active{background:var(--ink);color:#fff;border-color:var(--ink);}
+  .visit-panel{display:none;}
+  .visit-panel.active{display:block;}
+  @media (max-width:700px){
+    .visit-grid{grid-template-columns:1fr;}
+  }
+
+  /* ===== footer ===== */
+  footer{background:var(--sandal);padding:60px 0 24px;border-top:1px solid var(--line);margin-top:0;}
+  .f-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;margin-bottom:44px;}
+  .f-grid h5{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:16px;font-weight:600;}
+  .f-grid ul{list-style:none;}
+  .f-grid li{margin-bottom:10px;font-size:13.5px;color:var(--ink-dim);}
+  .f-grid li a{color:var(--accent);font-weight:600;}
+  .f-grid li a:hover{color:var(--ink);}
+  .f-about p{font-size:13.5px;color:var(--ink-dim);max-width:280px;margin-top:12px;}
+  .f-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:24px;border-top:1px solid var(--line);font-size:12px;color:var(--ink-faint);flex-wrap:wrap;gap:12px;}
+
+  @media (min-width:1440px){
+    .wrap{max-width:1320px;}
+    .image-strip .swiper-slide{height:460px;}
+  }
+  @media (max-width:1040px){
+    .wrap{padding:0 30px;}
+    .about{gap:44px;}
+    .gallery{grid-template-columns:repeat(5,1fr);}
+  }
+  @media (max-width:960px){
+    .gallery{grid-template-columns:repeat(4,1fr);}
+    .f-grid{grid-template-columns:1fr 1fr;}
+    .section{padding:70px 0;}
+    #about,#gallery{padding:22px 0;}
+  }
+  @media (max-width:700px){
+    .visit{padding:26px 22px;}
+  }
+  @media (max-width:560px){
+    .wrap{padding:0 20px;}
+    .nav{padding:14px 0;}
+    .logo{font-size:18px;}
+    .eyebrow{font-size:10px;}
+    .p-chip-row{gap:8px;}
+    .p-chip{padding:7px 14px;font-size:11px;}
+    .section{padding:42px 0;}
+    #about,#gallery{padding:16px 0;}
+    .product-strip{padding-bottom:26px;}
+    .section-head{margin-bottom:24px;}
+    .section-head h2{font-size:19px;}
+    .section-head p{font-size:13px;}
+    .gallery{grid-template-columns:repeat(3,1fr);gap:6px;}
+    .gallery-head h2{font-size:21px;}
+    .visit-actions{flex-direction:column;align-items:stretch;}
+    .visit-actions .btn{justify-content:center;}
+    .visit-top h3{font-size:20px;}
+    .newsletter h2{font-size:22px;}
+    .f-grid{grid-template-columns:1fr;gap:24px;}
+    .f-bottom{flex-direction:column;align-items:flex-start;}
+  }
+  @media (max-width:380px){
+    .gallery{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+    .reveal{opacity:1;transform:none;}
+  }
+
+  /* keep lift/scale/zoom hover effects for mouse users only —
+     on touch devices these were sticking after a tap and reading as "floating" */
+  @media (hover:hover) and (pointer:fine){
+    .btn-solid:hover{background:var(--accent);border-color:var(--accent);transform:perspective(600px) translateY(-3px) rotateX(4deg);box-shadow:0 14px 26px rgba(62,42,30,0.28);}
+    .btn-ghost:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px);box-shadow:var(--shadow-sm);}
+    .btn:active{transform:perspective(600px) translateY(1px) rotateX(-2deg) scale(.98);box-shadow:var(--shadow-xs);}
+    .g-tile:hover{transform:scale(1.06);z-index:2;box-shadow:var(--shadow-md);}
+  }
+  /* ===== ideology reel (Instagram Reels-style carousel) ===== */
+  .reel{
+    position:relative;aspect-ratio:9/14;width:min(100%,360px);margin:0 auto;
+    border-radius:var(--radius-lg);overflow:hidden;background:linear-gradient(160deg,var(--sandal),var(--sandal-deep));
+    box-shadow:0 20px 48px rgba(90,58,34,.22), 0 6px 16px rgba(90,58,34,.14);
+    border:1.5px solid rgba(255,255,255,0.28);
+  }
+  .reel-progress{position:absolute;top:14px;left:14px;right:14px;z-index:5;display:flex;gap:5px;}
+  .reel-progress .seg{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3);overflow:hidden;}
+  .reel-progress .seg i{display:block;height:100%;width:0%;background:#fff;border-radius:2px;}
+  .reel-progress .seg.done i{width:100%;}
+  .reel-progress .seg.active i{animation:reelfill linear forwards;}
+  @keyframes reelfill{from{width:0%;}to{width:100%;}}
+  .reel-track{position:relative;width:100%;height:100%;}
+  .reel-slide{
+    position:absolute;inset:0;opacity:0;transition:opacity .4s ease;
+    background-size:cover;background-position:center;
+  }
+  .reel-slide.active{opacity:1;}
+  .reel-slide::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg, rgba(90,58,34,0.85) 0%, rgba(90,58,34,0.35) 45%, rgba(90,58,34,0.1) 100%);}
+  .reel-slide-body{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:26px 22px;color:#fff;}
+  .reel-slide-body .eyebrow{color:var(--sandal-deep);display:block;margin-bottom:10px;}
+  .reel-stars{color:#D9B48F;font-size:15px;letter-spacing:3px;margin-bottom:8px;}
+  .reel-slide-body h3{color:#fff;font-size:clamp(19px,2.4vw,24px);margin-bottom:8px;}
+  .reel-slide-body p{color:rgba(255,255,255,0.82);font-size:13px;line-height:1.5;max-width:280px;}
+  .reel-zone{position:absolute;top:0;bottom:0;width:50%;background:none;border:none;cursor:pointer;z-index:4;}
+  .reel-zone-l{left:0;}
+  .reel-zone-r{right:0;}
+  @media (max-width:960px){
+    .reel{max-width:300px;}
+  }
+
+  /* ===== virtual showroom: circular launcher + popup ===== */
+  .showroom-launcher{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:40px;}
+  .showroom-circle{
+    width:104px;height:104px;border-radius:50%;
+    background:var(--ink);color:#fff;border:none;cursor:pointer;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
+    box-shadow:var(--shadow-md);transition:transform .3s cubic-bezier(.2,.8,.2,1), box-shadow .3s ease, background-color .3s ease;
+  }
+  .showroom-circle svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:1.6;}
+  .showroom-circle span{font-size:10px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;}
+  @media (hover:hover) and (pointer:fine){
+    .showroom-circle:hover{transform:translateY(-4px) scale(1.04);box-shadow:var(--shadow-lg);background:var(--accent);}
+  }
+  .showroom-launcher p{font-size:12.5px;color:var(--ink-dim);}
+
+  .showroom-popup{
+    display:none;position:fixed;inset:0;z-index:180;background:rgba(20,16,10,0.92);
+    align-items:center;justify-content:center;padding:20px;
+  }
+  .showroom-popup.open{display:flex;}
+  .showroom-popup-inner{width:100%;max-width:1000px;max-height:90vh;overflow-y:auto;}
+  .showroom-popup-close{
+    position:absolute;top:22px;right:26px;font-size:30px;color:#fff;cursor:pointer;
+    line-height:1;z-index:2;transition:opacity .2s ease;
+  }
+  .showroom-popup-close:hover{opacity:.7;}
+  .showroom-popup h2{color:#fff;text-align:center;margin-bottom:6px;}
+  .showroom-popup .sub{color:rgba(255,255,255,0.65);text-align:center;margin-bottom:34px;font-size:14px;}
+  .showroom-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;}
+  .room-card{position:relative;overflow:hidden;border-radius:var(--radius-lg);cursor:pointer;box-shadow:var(--shadow-md);transition:.4s;}
+  .room-card img{width:100%;height:280px;object-fit:cover;transition:.6s;display:block;}
+  @media (hover:hover) and (pointer:fine){
+    .room-card:hover{transform:translateY(-8px);}
+    .room-card:hover img{transform:scale(1.1);}
+  }
+  .room-overlay{position:absolute;left:0;right:0;bottom:0;padding:24px;background:linear-gradient(0deg, rgba(20,16,10,0.85), transparent);color:#fff;}
+  .room-overlay h3{color:#fff;font-size:17px;margin-bottom:12px;}
+  .room-overlay button{
+    padding:10px 20px;border:none;border-radius:22px;background:#fff;color:var(--ink);
+    cursor:pointer;font-weight:700;font-size:12px;font-family:'Inter';transition:.25s ease;
+  }
+  .room-overlay button:hover{background:var(--sandal);}
+
+  .room-fullscreen{display:none;position:relative;text-align:center;}
+  .room-fullscreen.open{display:block;}
+  .room-fullscreen img{width:100%;max-height:75vh;object-fit:cover;border-radius:var(--radius-lg);}
+  .room-back{
+    display:inline-flex;align-items:center;gap:8px;margin-top:22px;
+    color:#fff;font-size:13px;font-weight:600;cursor:pointer;
+  }
+  .room-back svg{width:16px;height:16px;stroke:currentColor;}
+  @media (max-width:560px){
+    .showroom-circle{width:84px;height:84px;}
+    .showroom-circle svg{width:22px;height:22px;}
+    .room-card img{height:200px;}
+  }
+
+  /* ===== limited time offer countdown (compact top bar) ===== */
+  .countdown-bar{
+    width:100%;background:var(--ink);color:#fff;
+    display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;
+    padding:8px 16px;text-align:center;
+  }
+  .countdown-bar h2{color:#fff;font-size:12px;font-weight:600;letter-spacing:.02em;font-family:'Inter',sans-serif;}
+  @media (max-width:560px){
+    .countdown-bar{padding:7px 12px;gap:6px;}
+    .countdown-bar h2{font-size:11px;}
+  }
+  #countdown{
+    font-family:'Fraunces',serif;font-size:15px;font-weight:500;
+    letter-spacing:1px;color:var(--sandal);
+  }
+  #countdown .unit{font-size:0.4em;font-family:'Inter';font-weight:600;color:rgba(255,255,255,0.6);margin:0 4px 0 2px;letter-spacing:0;}
+
+  /* ===== flip category cards ===== */
+  .flip-categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:14px;max-width:640px;}
+  .category-card{aspect-ratio:4/5;perspective:1000px;}
+  .category-card .inner{width:100%;height:100%;transition:.7s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d;position:relative;}
+  @media (hover:hover) and (pointer:fine){
+    .category-card:hover .inner{transform:rotateY(180deg);}
+  }
+  .category-card.flipped .inner{transform:rotateY(180deg);}
+  .category-card .front,.category-card .back{
+    position:absolute;inset:0;border-radius:var(--radius-md);backface-visibility:hidden;
+    display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
+    box-shadow:var(--shadow-sm);padding:12px;border:1px solid var(--line);
+  }
+  .category-card .front{background:var(--sandal-soft);}
+  .category-card .front .emoji{font-size:28px;margin-bottom:8px;}
+  .category-card .front h3{font-size:13px;}
+  .category-card .back{background:var(--ink);color:#fff;transform:rotateY(180deg);}
+  .category-card .back h3{color:#fff;font-size:13px;margin-bottom:5px;}
+  .category-card .back p{font-size:10px;color:rgba(255,255,255,0.7);margin-bottom:10px;}
+  .category-card .back button{
+    padding:7px 14px;border:none;border-radius:20px;background:#fff;color:var(--ink);
+    cursor:pointer;font-weight:700;font-size:10px;font-family:'Inter';transition:.25s ease;
+  }
+  .category-card .back button:hover{background:var(--sandal);}
+
+  /* ===== page load animation ===== */
+  #loader{
+    position:fixed;inset:0;background:var(--sandal);z-index:300;
+    display:flex;flex-direction:column;justify-content:center;align-items:center;
+    transition:opacity .4s ease, visibility .4s ease;
+  }
+  #loader.hidden{opacity:0;visibility:hidden;pointer-events:none;}
+  .loader-ring{
+    width:64px;height:64px;border-radius:50%;
+    border:3px solid var(--line);border-top-color:var(--accent);
+    animation:loaderSpin 0.9s linear infinite;margin-bottom:22px;
+  }
+  @keyframes loaderSpin{100%{transform:rotate(360deg);}}
+  .loader-logo{font-family:'Fraunces',serif;font-size:22px;font-weight:600;color:var(--heading);margin-bottom:6px;}
+  .loader-logo em{color:var(--accent);font-style:italic;font-weight:500;}
+  #loader p{font-size:12.5px;color:var(--ink-dim);letter-spacing:.03em;}
+
+  /* ===== floating action buttons ===== */
+  .floating-buttons{position:fixed;right:20px;bottom:20px;display:flex;flex-direction:column;gap:14px;z-index:90;}
+  .float{
+    width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    font-size:24px;text-decoration:none;border:none;cursor:pointer;
+    box-shadow:var(--shadow-md);animation:floatBob 2.4s ease-in-out infinite;transition:transform .25s ease;
+  }
+  @media (hover:hover) and (pointer:fine){
+    .float:hover{transform:scale(1.08);}
+  }
+  .float.whatsapp{background:#25D366;color:#fff;}
+  .float.call{background:var(--accent);color:#fff;}
+  @keyframes floatBob{50%{transform:translateY(-7px);}}
+  @media (max-width:560px){
+    .floating-buttons{right:14px;bottom:14px;gap:10px;}
+    .float{width:46px;height:46px;font-size:20px;}
+  }
+
+  /* ===== video reels row ===== */
+  .vreel-row{display:flex;gap:18px;overflow-x:auto;padding:10px 4px 14px;-webkit-overflow-scrolling:touch;scrollbar-width:none;perspective:1200px;position:relative;}
+  .vreel-row::-webkit-scrollbar{display:none;}
+  .vreel-card{
+    flex:0 0 auto;width:210px;aspect-ratio:9/16;border-radius:var(--radius-lg);overflow:hidden;position:relative;
+    background:linear-gradient(160deg,var(--sandal),var(--sandal-deep));cursor:pointer;
+    will-change:transform,opacity;transition:opacity .15s linear, transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+    transform-style:preserve-3d;backface-visibility:hidden;
+    box-shadow:0 14px 34px rgba(90,58,34,.20), 0 3px 10px rgba(90,58,34,.14);
+    border:1.5px solid rgba(255,255,255,0.28);
+  }
+  @media (hover:hover) and (pointer:fine){
+    .vreel-card:hover{transform:translateY(-6px);box-shadow:0 22px 46px rgba(90,58,34,.28), 0 6px 16px rgba(90,58,34,.16);border-color:rgba(255,255,255,0.45);}
+  }
+  .vreel-card video{width:100%;height:100%;object-fit:cover;display:block;}
+  .vreel-card::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg, rgba(20,16,10,0.85) 0%, rgba(20,16,10,0.3) 40%, rgba(20,16,10,0.02) 62%);pointer-events:none;}
+  .vreel-num{
+    position:absolute;top:12px;left:12px;z-index:2;color:rgba(255,255,255,0.85);
+    font-family:'Fraunces',serif;font-style:italic;font-size:12px;letter-spacing:.02em;
+  }
+  .vreel-caption{position:absolute;left:14px;right:50px;bottom:14px;z-index:2;color:#fff;}
+  .vreel-caption .eyebrow{
+    display:inline-block;margin-bottom:7px;font-size:9.5px;letter-spacing:.06em;
+    background:rgba(255,255,255,0.16);backdrop-filter:blur(4px);color:#fff;
+    padding:4px 9px;border-radius:100px;
+  }
+  .vreel-caption h4{color:#fff;font-size:14.5px;font-weight:500;line-height:1.25;}
+  .vreel-mute{
+    position:absolute;top:12px;right:12px;z-index:3;width:32px;height:32px;border-radius:50%;
+    background:rgba(20,16,10,0.45);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;
+    border:1px solid rgba(255,255,255,0.18);cursor:pointer;transition:background .2s ease, transform .2s ease;
+  }
+  @media (hover:hover) and (pointer:fine){
+    .vreel-mute:hover{background:rgba(20,16,10,0.65);transform:scale(1.08);}
+  }
+  .vreel-mute svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:1.8;}
+  .vreel-play{
+    position:absolute;inset:0;z-index:3;display:flex;align-items:center;justify-content:center;
+    background:rgba(20,16,10,0.3);opacity:0;transition:opacity .2s ease;pointer-events:none;
+  }
+  .vreel-card.paused .vreel-play{opacity:1;}
+  .vreel-play svg{width:46px;height:46px;fill:#fff;filter:drop-shadow(0 4px 10px rgba(0,0,0,.35));}
+  @media (max-width:560px){
+    .vreel-card{width:160px;}
+  }
+  .vreel-scroll-hint{
+    display:flex;align-items:center;gap:8px;justify-content:center;margin-top:4px;
+    font-size:12px;color:var(--ink-dim);
+  }
+  .vreel-scroll-hint svg{width:14px;height:14px;stroke:var(--accent);}
+
+  .best-sellers{background:var(--sandal);}
+  .best-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;perspective:1200px;}
+  .best-card{background:var(--white);border-radius:var(--radius-md);overflow:hidden;box-shadow:0 10px 30px rgba(90,74,32,.08);transition:transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease;cursor:pointer;display:block;position:relative;transform-style:preserve-3d;will-change:transform;}
+  .best-badge{
+    position:absolute;top:14px;left:14px;z-index:2;
+    background:var(--ink);color:#fff;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+    padding:6px 13px;border-radius:14px;box-shadow:var(--shadow-sm);
+  }
+  @media (hover:hover) and (pointer:fine){
+    .best-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg);}
+    .best-card:hover img{transform:scale(1.08);}
+  }
+  .best-card img{width:100%;height:180px;object-fit:cover;transition:.4s;display:block;}
+  .best-info{padding:12px;}
+  .best-info h3{margin-bottom:8px;color:var(--heading);}
+  .best-info span{color:var(--accent);font-size:14px;}
+  @media (max-width:560px){
+    .best-card img{height:150px;}
+  }
+  /* ===== splash overlay (home icon transition) ===== */
+  .splash-overlay{
+    position:fixed;inset:0;z-index:200;background:var(--sandal);
+    display:flex;align-items:center;justify-content:center;
+    opacity:0;pointer-events:none;transition:opacity .35s ease;
+  }
+  .splash-overlay.active{opacity:1;pointer-events:auto;}
+  .splash-logo{
+    font-family:'Fraunces',serif;font-size:28px;font-weight:600;color:var(--heading);
+    opacity:0;transform:scale(.94);transition:opacity .4s ease, transform .4s ease;
+  }
+  .splash-overlay.active .splash-logo{opacity:1;transform:scale(1);}
+  .splash-logo em{color:var(--accent);font-style:italic;font-weight:500;}
+
+  /* =========================
+     OUR STORY — about section
+  ========================= */
+  .our-story{position:relative;width:100%;background:#FFFFFF;padding:100px 7%;overflow:hidden;}
+  .story-container{max-width:1250px;margin:auto;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:100px;}
+  .story-tag{display:inline-block;font-size:12px;letter-spacing:4px;color:var(--ink-dim);margin-bottom:20px;position:relative;text-transform:uppercase;}
+  .story-tag::after{content:"";position:absolute;width:40px;height:1px;background:var(--accent);right:-55px;top:50%;}
+  .story-content h2{font-family:'Fraunces',serif;font-size:clamp(40px,5.5vw,72px);line-height:.98;font-weight:600;color:var(--heading);margin-bottom:30px;letter-spacing:-2px;}
+  .story-content h2 em{display:inline-block;font-weight:400;font-style:italic;color:var(--accent);}
+  .story-description{max-width:570px;color:var(--ink-dim);font-size:15.5px;line-height:1.8;margin-bottom:15px;}
+  .story-stats{display:flex;gap:45px;margin:36px 0;flex-wrap:wrap;}
+  .story-stat{position:relative;}
+  .story-stat:not(:last-child)::after{content:"";position:absolute;width:1px;height:42px;background:var(--line);right:-23px;top:5px;}
+  .story-stat h3{font-family:'Fraunces',serif;font-size:30px;color:var(--heading);margin-bottom:5px;}
+  .story-stat p{font-size:10.5px;letter-spacing:1px;color:var(--ink-faint);text-transform:uppercase;}
+  .story-visual{position:relative;height:580px;display:flex;justify-content:center;align-items:center;perspective:1200px;}
+  .story-glow{position:absolute;width:400px;height:400px;background:rgba(169,117,76,0.14);border-radius:50%;filter:blur(40px);animation:storyPulse 4s ease-in-out infinite;}
+  @keyframes storyPulse{0%,100%{transform:scale(.9);opacity:.6;}50%{transform:scale(1.1);opacity:1;}}
+  .story-card{position:relative;width:370px;height:480px;background:rgba(255,255,255,0.9);border:1px solid var(--line);border-radius:26px;box-shadow:20px 25px 55px rgba(62,42,30,0.14), inset 0 0 30px rgba(255,255,255,0.8);backdrop-filter:blur(12px);transform-style:preserve-3d;transition:transform .2s ease;padding:28px;z-index:2;}
+  .story-card-top{display:flex;justify-content:space-between;color:var(--ink-faint);font-size:11px;letter-spacing:2px;}
+  .story-card-top strong{color:var(--heading);}
+  .story-chair{position:absolute;width:230px;height:280px;left:50%;top:50%;transform:translate(-50%,-45%) rotateX(-8deg) rotateY(-15deg);transform-style:preserve-3d;transition:transform .5s;}
+  .story-chair-back{position:absolute;width:155px;height:140px;left:38px;top:14px;background:linear-gradient(135deg,var(--accent-soft),var(--ink));border-radius:32px 32px 14px 14px;transform:translateZ(-30px) rotateX(-4deg);box-shadow:inset 8px 8px 15px rgba(255,255,255,0.12),15px 20px 30px rgba(62,42,30,0.2);}
+  .story-chair-seat{position:absolute;width:185px;height:60px;left:23px;top:140px;background:linear-gradient(135deg,var(--accent),var(--heading));border-radius:22px;transform:rotateX(8deg) translateZ(28px);box-shadow:0 25px 30px rgba(62,42,30,0.25);}
+  .story-chair-arm{position:absolute;width:23px;height:92px;background:linear-gradient(90deg,var(--ink),var(--accent-soft));border-radius:18px;top:117px;transform:translateZ(32px);}
+  .story-chair-arm.left{left:9px;}
+  .story-chair-arm.right{right:9px;}
+  .story-chair-leg{position:absolute;width:11px;height:92px;background:var(--heading);top:186px;border-radius:9px;transform:rotate(5deg);}
+  .story-chair-leg.left{left:42px;}
+  .story-chair-leg.right{right:42px;}
+  .story-card-bottom{position:absolute;bottom:28px;left:28px;right:28px;display:flex;justify-content:space-between;font-size:9px;letter-spacing:3px;color:var(--ink-faint);border-top:1px solid var(--line);padding-top:14px;}
+  .story-badge{position:absolute;right:-20px;top:110px;width:112px;height:112px;background:var(--ink);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;font-size:10.5px;line-height:1.5;box-shadow:0 20px 40px rgba(62,42,30,0.3);animation:storyFloat 3s ease-in-out infinite;z-index:5;}
+  .story-badge span{font-size:19px;margin-bottom:5px;color:#fff;}
+  @keyframes storyFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-16px);}}
+  .story-shape{position:absolute;border:1px solid var(--line);border-radius:50%;pointer-events:none;}
+  .story-shape.one{width:340px;height:340px;left:-170px;top:90px;animation:storyRotate 20s linear infinite;}
+  .story-shape.two{width:240px;height:240px;right:-110px;bottom:40px;animation:storyRotate 15s linear infinite reverse;}
+  @keyframes storyRotate{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}
+  @media (max-width:900px){
+    .our-story{padding:70px 6%;}
+    .story-container{grid-template-columns:1fr;gap:60px;}
+    .story-content{text-align:center;}
+    .story-description{margin-left:auto;margin-right:auto;}
+    .story-tag::after{display:none;}
+    .story-stats{justify-content:center;gap:30px;}
+    .story-content .about-btn-link{margin:auto;}
+    .story-visual{height:480px;}
+  }
+  @media (max-width:500px){
+    .story-content h2{font-size:44px;letter-spacing:-1px;}
+    .story-stats{gap:15px;}
+    .story-stat:not(:last-child)::after{right:-8px;}
+    .story-stat h3{font-size:22px;}
+    .story-stat p{font-size:8px;}
+    .story-card{width:300px;height:410px;}
+    .story-badge{right:-4px;top:75px;width:88px;height:88px;}
+  }
+</style>
+</head>
+<body style="background:#FFFFFF;">
+
+<div id="loader">
+  <div class="loader-ring"></div>
+  <div class="loader-logo">JV <em>Furniture</em></div>
+  <p>Loading...</p>
+</div>
+
+<div class="splash-overlay" id="splashOverlay">
+  <div class="splash-logo">JV <em>Furniture</em></div>
+</div>
+
+<div class="countdown-bar">
+  <h2>🔥 Limited Time Offer</h2>
+  <h3 id="countdown"></h3>
+</div>
+
+<div class="offer-bar">
+  <button class="nav-btn" id="offerPrev" aria-label="Previous offer">&#8249;</button>
+  <div class="offer-content">
+    <div class="offer-text" id="offerText">🎉 Visit our showroom in Tiruchirappalli</div>
+  </div>
+  <button class="nav-btn" id="offerNext" aria-label="Next offer">&#8250;</button>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <button class="burger" id="burgerBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <div class="logo">JV <em>Furniture</em></div>
+    <div class="nav-icons">
+      <a href="tel:+919842493451" class="nav-icon" aria-label="Call the showroom">
+        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.11 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.98.36 1.94.68 2.86a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.22-1.24a2 2 0 0 1 2.11-.45c.92.32 1.88.55 2.86.68A2 2 0 0 1 22 16.92Z"/></svg>
+      </a>
+      <a href="#visit" class="nav-icon" aria-label="Visit Us / Location">
+        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+      </a>
+      <a href="https://wa.me/919842493451" class="nav-icon" aria-label="Message on WhatsApp">
+        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+<div class="nav-scrim" id="navScrim"></div>
+<nav class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-head">
+    <div class="logo">JV <em>Furniture</em></div>
+    <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">✕</button>
+  </div>
+  <div class="mobile-nav-links">
+    <div class="mobile-nav-row">
+      <a href="category.html">Categories</a>
+      <button class="mobile-nav-caret" id="categoriesCaret" aria-label="Toggle categories list" aria-expanded="false">
+        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+    </div>
+    <div class="mobile-nav-sub" id="categoriesSub">
+      <a href="category.html?name=Wardrobe">Wardrobe</a>
+      <a href="category.html?name=Sofa">Sofa</a>
+      <a href="category.html?name=Dressing%20Table">Dressing Table</a>
+      <a href="category.html?name=Dining%20Table">Dining Table</a>
+      <a href="category.html?name=Pooja%20Table">Pooja Table</a>
+      <a href="category.html?name=Office%20Table">Office Table</a>
+      <a href="category.html?name=Office%20Chair">Office Chair</a>
+      <a href="category.html?name=Mattress">Mattress</a>
+      <a href="category.html?name=Shoe%20Rack">Shoe Rack</a>
+      <a href="category.html?name=Coffee%20Table">Coffee Table</a>
+      <a href="category.html?name=Study%20Table">Study Table</a>
+    </div>
+    <a href="#our-story">About</a>
+  </div>
+</nav>
+
+<section class="image-strip">
+  <div class="swiper hero-slider">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?fm=jpg&q=70&w=1600&auto=format&fit=crop" alt="Handcrafted wooden dining set" loading="lazy">
+        <div class="strip-caption"><span class="eyebrow">Dining Collection</span><h3>Dining tables, <em>handcrafted.</em></h3></div>
+      </div>
+      <div class="swiper-slide">
+        <img src="https://images.unsplash.com/photo-1755288556391-c4911fa13627?fm=jpg&q=70&w=1600&auto=format&fit=crop" alt="Solid wood living room furniture" loading="lazy">
+        <div class="strip-caption"><span class="eyebrow">Living Room</span><h3>Solid wood, <em>built to last.</em></h3></div>
+      </div>
+      <div class="swiper-slide">
+        <img src="https://images.unsplash.com/photo-1764076327046-fe35f955cba1?fm=jpg&q=70&w=1600&auto=format&fit=crop" alt="Wooden bedroom set" loading="lazy">
+        <div class="strip-caption"><span class="eyebrow">Bedroom Collection</span><h3>Rest easy, <em>sleep well.</em></h3></div>
+      </div>
+      <div class="swiper-slide">
+        <img src="https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?fm=jpg&q=70&w=1600&auto=format&fit=crop" alt="Wood workshop craftsmanship" loading="lazy">
+        <div class="strip-caption"><span class="eyebrow">Our Workshop</span><h3>Every piece, <em>made by hand.</em></h3></div>
+      </div>
+      <div class="swiper-slide">
+        <img src="https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?fm=jpg&q=70&w=1600&auto=format&fit=crop" alt="Wooden storage furniture" loading="lazy">
+        <div class="strip-caption"><span class="eyebrow">Storage Collection</span><h3>Organised, <em>beautifully.</em></h3></div>
+      </div>
+      <div class="swiper-slide">
+        <img src="https://images.unsplash.com/photo-1767963758785-b9def36c13e3?fm=jpg&q=70&w=1600&auto=format&fit=crop" alt="Wooden furniture detail" loading="lazy">
+        <div class="strip-caption"><span class="eyebrow">The Detail</span><h3>Joinery you can <em>feel.</em></h3></div>
+      </div>
+    </div>
+    <div class="swiper-pagination image-strip-pagination"></div>
+  </div>
+</section>
+
+
+
+<div class="product-strip" id="categories">
+  <div class="wrap strip-head">
+    <span class="eyebrow">Shop the Workshop</span>
+    <h2 style="font-size:clamp(22px,2.4vw,28px);margin-top:8px;">Pieces moving this week</h2>
+  </div>
+  <div class="p-track">
+    <a class="p-tile" href="category.html?name=Sofa"><img src="https://images.unsplash.com/photo-1755288556391-c4911fa13627?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Seating" loading="lazy"><span>Seating</span></a>
+    <a class="p-tile" href="category.html?name=Dining%20Table"><img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Dining" loading="lazy"><span>Dining</span></a>
+    <a class="p-tile" href="category.html?name=Wardrobe"><img src="https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Storage" loading="lazy"><span>Storage</span></a>
+    <a class="p-tile" href="category.html?name=Mattress"><img src="https://images.unsplash.com/photo-1764076327046-fe35f955cba1?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Bedroom" loading="lazy"><span>Bedroom</span></a>
+    <a class="p-tile" href="category.html?name=Coffee%20Table"><img src="https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Living Room" loading="lazy"><span>Living Room</span></a>
+    <a class="p-tile" href="category.html?name=Office%20Table"><img src="https://images.unsplash.com/photo-1565018968331-61145555526b?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Office" loading="lazy"><span>Office</span></a>
+    <a class="p-tile" href="category.html?name=Coffee%20Table"><img src="https://images.unsplash.com/photo-1755288556391-c4911fa13627?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Outdoor" loading="lazy"><span>Outdoor</span></a>
+    <a class="p-tile" href="category.html?name=Wardrobe"><img src="https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Wardrobes" loading="lazy"><span>Wardrobes</span></a>
+    <a class="p-tile" href="category.html?name=Sofa"><img src="https://images.unsplash.com/photo-1755288556391-c4911fa13627?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Seating" loading="lazy"><span>Seating</span></a>
+    <a class="p-tile" href="category.html?name=Dining%20Table"><img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Dining" loading="lazy"><span>Dining</span></a>
+    <a class="p-tile" href="category.html?name=Wardrobe"><img src="https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Storage" loading="lazy"><span>Storage</span></a>
+    <a class="p-tile" href="category.html?name=Mattress"><img src="https://images.unsplash.com/photo-1764076327046-fe35f955cba1?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Bedroom" loading="lazy"><span>Bedroom</span></a>
+    <a class="p-tile" href="category.html?name=Coffee%20Table"><img src="https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Living Room" loading="lazy"><span>Living Room</span></a>
+    <a class="p-tile" href="category.html?name=Office%20Table"><img src="https://images.unsplash.com/photo-1565018968331-61145555526b?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Office" loading="lazy"><span>Office</span></a>
+    <a class="p-tile" href="category.html?name=Coffee%20Table"><img src="https://images.unsplash.com/photo-1755288556391-c4911fa13627?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Outdoor" loading="lazy"><span>Outdoor</span></a>
+    <a class="p-tile" href="category.html?name=Wardrobe"><img src="https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Wardrobes" loading="lazy"><span>Wardrobes</span></a>
+  </div>
+  <div class="wrap" style="text-align:center;margin-top:32px;">
+    <a href="category.html" class="btn btn-solid">Browse All Pieces →</a>
+  </div>
+</div>
+
+<section class="our-story" id="our-story">
+  <div class="story-shape one"></div>
+  <div class="story-shape two"></div>
+  <div class="story-container">
+    <div class="story-content reveal">
+      <span class="story-tag">About JV Furniture</span>
+      <h2>We Create<br><em>Spaces</em><br>You'll Love.</h2>
+      <p class="story-description">Furniture is more than an object — it's part of your lifestyle, comfort and memories. Our collection blends timeless design, honest craftsmanship and everyday living.</p>
+      <p class="story-description">From handcrafted seating to beds, dining sets and wardrobes, every piece is made in our Trichy workshop to bring comfort and character to your home.</p>
+      <div class="story-stats">
+        <div class="story-stat"><h3 data-count="15">0</h3><p>Years Experience</p></div>
+        <div class="story-stat"><h3 data-count="5000">0</h3><p>Happy Customers</p></div>
+        <div class="story-stat"><h3 data-count="100">0</h3><p>Premium Designs</p></div>
+      </div>
+      <a href="category.html" class="btn btn-solid">Explore Collection <span>→</span></a>
+    </div>
+    <div class="story-visual reveal">
+      <div class="story-glow"></div>
+      <div class="story-card">
+        <div class="story-card-top"><span>EST.</span><strong>2010</strong></div>
+        <div class="story-chair">
+          <div class="story-chair-back"></div>
+          <div class="story-chair-seat"></div>
+          <div class="story-chair-arm left"></div>
+          <div class="story-chair-arm right"></div>
+          <div class="story-chair-leg left"></div>
+          <div class="story-chair-leg right"></div>
+        </div>
+        <div class="story-card-bottom"><span>CRAFTED</span><span>WITH CARE</span></div>
+      </div>
+      <div class="story-badge"><span>✦</span>Premium<br>Craftsmanship</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap about">
+    <div class="reel reveal" id="ideologyReel">
+      <div class="reel-progress" id="reelProgress"></div>
+      <div class="reel-track" id="reelTrack"></div>
+      <button class="reel-zone reel-zone-l" id="reelPrev" aria-label="Previous"></button>
+      <button class="reel-zone reel-zone-r" id="reelNext" aria-label="Next"></button>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="section" id="watch-reels" style="padding-bottom:20px;">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Watch · 9 Clips</span>
+        <h2>From the workshop</h2>
+      </div>
+      <p>Short clips of the making — swipe to watch, tap the speaker for sound.</p>
+    </div>
+  </div>
+  <div class="vreel-row" id="vreelRow">
+      <div class="vreel-card" data-index="0">
+        <span class="vreel-num">01/09</span>
+        <video src="videos/reel-1.mp4" poster="https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?fm=jpg&q=70&w=500&auto=format&fit=crop" muted loop playsinline></video>
+        <button class="vreel-mute" aria-label="Toggle sound">
+          <svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M19 5a13 13 0 0 1 0 14M15.5 8.5a6.5 6.5 0 0 1 0 7"/></svg>
+        </button>
+        <div class="vreel-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7L8 5Z"/></svg></div>
+        <div class="vreel-caption"><span class="eyebrow">Workshop</span><h4>Cutting the timber</h4></div>
+      </div>
+      <div class="vreel-card" data-index="1">
+        <span class="vreel-num">02/09</span>
+        <video src="videos/reel-2.mp4" poster="https://images.unsplash.com/photo-1767963758785-b9def36c13e3?fm=jpg&q=70&w=500&auto=format&fit=crop" muted loop playsinline></video>
+        <button class="vreel-mute" aria-label="Toggle sound">
+          <svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M19 5a13 13 0 0 1 0 14M15.5 8.5a6.5 6.5 0 0 1 0 7"/></svg>
+        </button>
+        <div class="vreel-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7L8 5Z"/></svg></div>
+        <div class="vreel-caption"><span class="eyebrow">Joinery</span><h4>Hand-cut joints</h4></div>
+      </div>
+      <div class="vreel-card" data-index="2">
+        <span class="vreel-num">03/09</span>
+        <video src="videos/reel-3.mp4" poster="https://images.unsplash.com/photo-1615529182904-14819c35db37?fm=jpg&q=70&w=500&auto=format&fit=crop" muted loop playsinline></video>
+        <button class="vreel-mute" aria-label="Toggle sound">
+          <svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M19 5a13 13 0 0 1 0 14M15.5 8.5a6.5 6.5 0 0 1 0 7"/></svg>
+        </button>
+        <div class="vreel-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7L8 5Z"/></svg></div>
+        <div class="vreel-caption"><span class="eyebrow">Finishing</span><h4>Sanding &amp; polish</h4></div>
+      </div>
+      <div class="vreel-card" data-index="3">
+        <span class="vreel-num">04/09</span>
+        <video src="videos/reel-4.mp4" poster="https://images.unsplash.com/photo-1764076327046-fe35f955cba1?fm=jpg&q=70&w=500&auto=format&fit=crop" muted loop playsinline></video>
+        <button class="vreel-mute" aria-label="Toggle sound">
+          <svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M19 5a13 13 0 0 1 0 14M15.5 8.5a6.5 6.5 0 0 1 0 7"/></svg>
+        </button>
+        <div class="vreel-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7L8 5Z"/></svg></div>
+        <div class="vreel-caption"><span class="eyebrow">Delivery</span><h4>Ready to go home</h4></div>
+      </div>
+      <div class="vreel-card" data-index="4">
+        <span class="vreel-num">05/09</span>
+        <video src="videos/reel-5.mp4" poster="https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?fm=jpg&q=70&w=500&auto=format&fit=crop" muted loop playsinline></video>
+        <button class="vreel-mute" aria-label="Toggle sound">
+          <svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M19 5a13 13 0 0 1 0 14M15.5 8.5a6.5 6.5 0 0 1 0 7"/></svg>
+        </button>
+        <div class="vreel-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7L8 5Z"/></svg></div>
+        <div class="vreel-caption"><span class="eyebrow">Showroom</span><h4>Piece in a home</h4></div>
+      </div>
+      <div class="vreel-card" data-index="5">
+        <span class="vreel-num">06/09</span>
+        <video src="videos/reel-6.mp4" poster="https://images.unsplash.com/photo-1755288556391-c4911fa13627?fm=jpg&q=70&w=500&auto=format&fit=crop" muted loop playsinline></video>
+        <button class="vreel-mute" aria-label="Toggle sound">
+          <svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M19 5a13 13 0 0 1 0 14M15.5 8.5a6.5 6.5 0 0 1 0 7"/></svg>
+        </button>
+        <div class="vreel-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7L8 5Z"/></svg></div>
+        <div class="vreel-caption"><span class="eyebrow">Wood Selection</span><h4>Choosing the right grain</h4></div>
+      </div>
+      <div class="vreel-card" data-index="6">
+        <span class="vreel-num">07/09</span>
+        <video src="videos/reel-7.mp4" poster="https://images.unsplash.com/photo-1764076327046-fe35f955cba1?fm=jpg&q=70&w=500&auto=format&fit=crop" muted loop playsinline></video>
+        <button class="vreel-mute" aria-label="Toggle sound">
+          <svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M19 5a13 13 0 0 1 0 14M15.5 8.5a6.5 6.5 0 0 1 0 7"/></svg>
+        </button>
+        <div class="vreel-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7L8 5Z"/></svg></div>
+        <div class="vreel-caption"><span class="eyebrow">Assembly</span><h4>Piece by piece</h4></div>
+      </div>
+      <div class="vreel-card" data-index="7">
+        <span class="vreel-num">08/09</span>
+        <video src="videos/reel-8.mp4" poster="https://images.unsplash.com/photo-1615529182904-14819c35db37?fm=jpg&q=70&w=500&auto=format&fit=crop" muted loop playsinline></video>
+        <button class="vreel-mute" aria-label="Toggle sound">
+          <svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M19 5a13 13 0 0 1 0 14M15.5 8.5a6.5 6.5 0 0 1 0 7"/></svg>
+        </button>
+        <div class="vreel-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7L8 5Z"/></svg></div>
+        <div class="vreel-caption"><span class="eyebrow">Quality Check</span><h4>Every joint tested</h4></div>
+      </div>
+      <div class="vreel-card" data-index="8">
+        <span class="vreel-num">09/09</span>
+        <video src="videos/reel-9.mp4" poster="https://images.unsplash.com/photo-1767963758785-b9def36c13e3?fm=jpg&q=70&w=500&auto=format&fit=crop" muted loop playsinline></video>
+        <button class="vreel-mute" aria-label="Toggle sound">
+          <svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M19 5a13 13 0 0 1 0 14M15.5 8.5a6.5 6.5 0 0 1 0 7"/></svg>
+        </button>
+        <div class="vreel-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7L8 5Z"/></svg></div>
+        <div class="vreel-caption"><span class="eyebrow">Behind the Scenes</span><h4>A day at JV Furniture</h4></div>
+      </div>
+    </div>
+  <p class="vreel-scroll-hint"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6 3 12l6 6M21 12H3"/></svg> Swipe to watch more <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6 6 6-6 6M3 12h18"/></svg></p>
+</section>
+
+
+<section class="best-sellers section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Best Sellers</span>
+        <h2>Most Loved Furniture</h2>
+      </div>
+      <p>Our customers' favourite furniture collections.</p>
+    </div>
+
+    <div class="best-grid stagger">
+
+      <a class="best-card reveal" href="category.html?name=Sofa">
+        <span class="best-badge">Bestseller</span>
+        <img src="https://images.unsplash.com/photo-1755288556391-c4911fa13627?fm=jpg&q=70&w=700&auto=format&fit=crop" alt="Premium Sofa" loading="lazy">
+        <div class="best-info">
+          <h3>Premium Sofa</h3>
+          <span>★★★★★ (124 Reviews)</span>
+        </div>
+      </a>
+
+      <a class="best-card reveal" href="category.html?name=Mattress">
+        <span class="best-badge">Bestseller</span>
+        <img src="https://images.unsplash.com/photo-1764076327046-fe35f955cba1?fm=jpg&q=70&w=700&auto=format&fit=crop" alt="Wooden Bed" loading="lazy">
+        <div class="best-info">
+          <h3>Wooden Bed</h3>
+          <span>★★★★★ (98 Reviews)</span>
+        </div>
+      </a>
+
+      <a class="best-card reveal" href="category.html?name=Dining%20Table">
+        <span class="best-badge">Bestseller</span>
+        <img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?fm=jpg&q=70&w=700&auto=format&fit=crop" alt="Dining Table" loading="lazy">
+        <div class="best-info">
+          <h3>Dining Table</h3>
+          <span>★★★★★ (82 Reviews)</span>
+        </div>
+      </a>
+
+      <a class="best-card reveal" href="category.html?name=Wardrobe">
+        <span class="best-badge">Bestseller</span>
+        <img src="https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?fm=jpg&q=70&w=700&auto=format&fit=crop" alt="Wardrobe" loading="lazy">
+        <div class="best-info">
+          <h3>Wardrobe</h3>
+          <span>★★★★★ (65 Reviews)</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" id="visit">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Visit Us</span>
+        <h2>Come see the workshop</h2>
+      </div>
+    </div>
+
+    <div class="visit-tabs reveal" id="visitTabs">
+      <button class="visit-tab active" data-panel="0">Main Showroom</button>
+      <button class="visit-tab" data-panel="1">Thillai Nagar Outlet</button>
+    </div>
+
+    <div class="visit-panel active" data-panel="0">
+      <div class="visit-layout">
+        <div class="visit-map reveal">
+          <img src="https://images.unsplash.com/photo-1580554430120-94cfcb3adf25?fm=jpg&q=70&w=900&auto=format&fit=crop" alt="JV Furniture showroom and workshop storefront" loading="lazy">
+          <a href="https://maps.google.com/?q=JV+Furniture+124/1A+Chennai+Trichy+Hwy+Tiruchirappalli" class="visit-map-pin" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            View on Google Maps
+          </a>
+        </div>
+        <div class="visit reveal">
+          <div class="visit-top">
+            <div>
+              <span class="eyebrow">Showroom</span>
+              <h3>JV Furniture</h3>
+            </div>
+            <a href="https://maps.google.com/?q=JV+Furniture+124/1A+Chennai+Trichy+Hwy+Tiruchirappalli" class="btn btn-ghost">Get Directions</a>
+          </div>
+          <div class="visit-grid">
+            <div class="visit-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div><b>Address</b>124/1A, Chennai - Trichy Hwy, Old Palpannai, Tiruchirappalli, Tamil Nadu 620008</div>
+            </div>
+            <div class="visit-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.11 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.98.36 1.94.68 2.86a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.22-1.24a2 2 0 0 1 2.11-.45c.92.32 1.88.55 2.86.68A2 2 0 0 1 22 16.92Z"/></svg>
+              <div><b>Phone</b><a href="tel:+919842493451">+91 98424 93451</a></div>
+            </div>
+            <div class="visit-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+              <div><b>Email</b><a href="mailto:saamyindustries@yahoo.com">saamyindustries@yahoo.com</a></div>
+            </div>
+            <div class="visit-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+              <div><b>Instagram</b><a href="https://www.instagram.com/jvfurniture.trichy">@jvfurniture.trichy</a></div>
+            </div>
+            <div class="visit-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              <div><b>Facebook</b><a href="https://www.facebook.com/share/1Pgjg2AjMM/?mibextid=wwXIfr" target="_blank" rel="noopener">JV Furniture</a></div>
+            </div>
+          </div>
+          <div class="visit-actions">
+            <a href="https://wa.me/919842493451" class="btn btn-solid">Message on WhatsApp</a>
+            <a href="tel:+919842493451" class="btn btn-ghost">Call the Showroom</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="visit-panel" data-panel="1">
+      <div class="visit-layout">
+        <div class="visit-map reveal">
+          <img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?fm=jpg&q=70&w=900&auto=format&fit=crop" alt="JV Furniture Thillai Nagar outlet" loading="lazy">
+          <a href="https://maps.google.com/?q=JV+Furniture+Thillai+Nagar+Tiruchirappalli" class="visit-map-pin" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            View on Google Maps
+          </a>
+        </div>
+        <div class="visit reveal">
+          <div class="visit-top">
+            <div>
+              <span class="eyebrow">Outlet</span>
+              <h3>JV Furniture</h3>
+            </div>
+            <a href="https://maps.google.com/?q=JV+Furniture+Thillai+Nagar+Tiruchirappalli" class="btn btn-ghost">Get Directions</a>
+          </div>
+          <div class="visit-grid">
+            <div class="visit-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div><b>Address</b>Bharathiyar Salai, Thillai Nagar, Tiruchirappalli, Tamil Nadu 620018</div>
+            </div>
+            <div class="visit-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.11 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.98.36 1.94.68 2.86a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.22-1.24a2 2 0 0 1 2.11-.45c.92.32 1.88.55 2.86.68A2 2 0 0 1 22 16.92Z"/></svg>
+              <div><b>Phone</b><a href="tel:+919843083451">+91 98430 83451</a></div>
+            </div>
+            <div class="visit-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+              <div><b>Email</b><a href="mailto:saamyindustries@yahoo.com">saamyindustries@yahoo.com</a></div>
+            </div>
+            <div class="visit-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+              <div><b>Instagram</b><a href="https://www.instagram.com/jvfurniture.trichy">@jvfurniture.trichy</a></div>
+            </div>
+            <div class="visit-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              <div><b>Facebook</b><a href="https://www.facebook.com/share/1Pgjg2AjMM/?mibextid=wwXIfr" target="_blank" rel="noopener">JV Furniture</a></div>
+            </div>
+          </div>
+          <div class="visit-actions">
+            <a href="https://wa.me/919843083451" class="btn btn-solid">Message on WhatsApp</a>
+            <a href="tel:+919843083451" class="btn btn-ghost">Call the Showroom</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<div class="ideology-strip">
+  <div class="marquee">
+    <span>Solid Wood</span><span>·</span><span>Handmade Joinery</span><span>·</span><span>Made in Trichy</span><span>·</span><span>Built to Order</span><span>·</span>
+    <span>Solid Wood</span><span>·</span><span>Handmade Joinery</span><span>·</span><span>Made in Trichy</span><span>·</span><span>Built to Order</span><span>·</span>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div class="f-about">
+        <div class="logo">JV <em>Furniture</em></div>
+        <p>Handcrafted solid wood furniture, made to order in Tiruchirappalli.</p>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li>124/1A, Chennai - Trichy Hwy,<br>Old Palpannai, Tiruchirappalli 620008</li>
+          <li><a href="tel:+919842493451">+91 98424 93451</a></li>
+          <li><a href="mailto:saamyindustries@yahoo.com">saamyindustries@yahoo.com</a></li>
+          <li><a href="https://www.instagram.com/jvfurniture.trichy" target="_blank" rel="noopener">@jvfurniture.trichy</a></li>
+          <li><a href="https://www.facebook.com/share/1Pgjg2AjMM/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 JV Furniture. All rights reserved.</span>
+      <span>Handcrafted, not mass-produced.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+  const siteHeader = document.querySelector('header');
+  function toggleHeaderShadow(){
+    siteHeader.classList.toggle('scrolled', window.scrollY > 8);
+  }
+  window.addEventListener('scroll', toggleHeaderShadow, { passive:true });
+  toggleHeaderShadow();
+
+  const obs = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); obs.unobserve(e.target); } });
+  },{threshold:0.15});
+  document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+
+  const REEL_SLIDES = [
+    {
+      img: "https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?fm=jpg&q=70&w=700&auto=format&fit=crop",
+      eyebrow: "Google Review",
+      title: "\u201cBest furniture shop in Trichy, hands down.\u201d",
+      text: "— Karthik R., ordered a dining set and wardrobe"
+    },
+    {
+      img: "https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?fm=jpg&q=70&w=700&auto=format&fit=crop",
+      eyebrow: "Customer Review",
+      title: "\u201cSolid wood, honest pricing, no shortcuts.\u201d",
+      text: "— Priya S., custom wardrobe & study table"
+    },
+    {
+      img: "https://images.unsplash.com/photo-1615529182904-14819c35db37?fm=jpg&q=70&w=700&auto=format&fit=crop",
+      eyebrow: "Google Review",
+      title: "\u201cMade exactly to the measurements we sent.\u201d",
+      text: "— Mohammed A., made-to-order dining table"
+    },
+    {
+      img: "https://images.unsplash.com/photo-1767963758785-b9def36c13e3?fm=jpg&q=70&w=700&auto=format&fit=crop",
+      eyebrow: "Customer Review",
+      title: "\u201cVisited the workshop — genuinely impressed.\u201d",
+      text: "— Deepa V., pooja table & shoe rack"
+    },
+    {
+      img: "https://images.unsplash.com/photo-1764076327046-fe35f955cba1?fm=jpg&q=70&w=700&auto=format&fit=crop",
+      eyebrow: "Google Review",
+      title: "\u201cStill looks brand new after two years.\u201d",
+      text: "— Suresh K., sofa & coffee table"
+    }
+  ];
+  const REEL_DURATION = 4000;
+  let reelIndex = 0;
+  let reelTimer = null;
+  const reelTrack = document.getElementById('reelTrack');
+  const reelProgress = document.getElementById('reelProgress');
+
+  function renderReelSlides(){
+    reelTrack.innerHTML = REEL_SLIDES.map(s => `
+      <div class="reel-slide" style="background-image:url('${s.img}')">
+        <div class="reel-slide-body">
+          <span class="eyebrow">${s.eyebrow}</span>
+          <div class="reel-stars">★★★★★</div>
+          <h3>${s.title}</h3>
+          <p>${s.text}</p>
+        </div>
+      </div>
+    `).join('');
+    reelProgress.innerHTML = REEL_SLIDES.map(()=>'<div class="seg"><i></i></div>').join('');
+  }
+
+  function showReelSlide(i, restart){
+    const slides = reelTrack.querySelectorAll('.reel-slide');
+    const segs = reelProgress.querySelectorAll('.seg');
+    slides.forEach((el,idx)=>el.classList.toggle('active', idx===i));
+    segs.forEach((seg,idx)=>{
+      seg.classList.remove('done','active');
+      seg.querySelector('i').style.animation='none';
+      if(idx < i) seg.classList.add('done');
+      if(idx === i){
+        seg.classList.add('active');
+        void seg.offsetWidth;
+        seg.querySelector('i').style.animation = `reelfill ${REEL_DURATION}ms linear forwards`;
+      }
+    });
+    if(restart !== false) restartReelTimer();
+  }
+
+  function nextReelSlide(){ reelIndex = (reelIndex+1) % REEL_SLIDES.length; showReelSlide(reelIndex); }
+  function prevReelSlide(){ reelIndex = (reelIndex-1+REEL_SLIDES.length) % REEL_SLIDES.length; showReelSlide(reelIndex); }
+  function restartReelTimer(){
+    clearTimeout(reelTimer);
+    reelTimer = setTimeout(nextReelSlide, REEL_DURATION);
+  }
+
+  renderReelSlides();
+  showReelSlide(0);
+  document.getElementById('reelNext').addEventListener('click', ()=>{ nextReelSlide(); });
+  document.getElementById('reelPrev').addEventListener('click', ()=>{ prevReelSlide(); });
+  document.getElementById('ideologyReel').addEventListener('mouseenter', ()=>clearTimeout(reelTimer));
+  document.getElementById('ideologyReel').addEventListener('mouseleave', ()=>restartReelTimer());
+
+  // ===== video reels: infinite swipe loop, autoplay in view, tap to pause/unmute =====
+  const vreelRow = document.getElementById('vreelRow');
+  if(vreelRow && vreelRow.children.length){
+    const realCards = Array.from(vreelRow.children);
+    const N = realCards.length;
+    const CLONES = N; // full duplicate set both sides — plenty of buffer so a fast swipe never runs out of cards before the loop-back fires
+
+    // prepend a full clone set of all cards, append a full clone set of all cards —
+    // this is what makes the swipe feel endless in both directions, even on fast momentum swipes.
+    realCards.slice().reverse().forEach(card=>{
+      vreelRow.insertBefore(card.cloneNode(true), vreelRow.firstChild);
+    });
+    realCards.forEach(card=>{
+      vreelRow.appendChild(card.cloneNode(true));
+    });
+
+    const allCards = () => Array.from(vreelRow.querySelectorAll('.vreel-card'));
+    let cardStep = 0;
+
+    function measure(){
+      const first = vreelRow.querySelector('.vreel-card');
+      const styles = getComputedStyle(vreelRow);
+      cardStep = first.getBoundingClientRect().width + parseFloat(styles.gap || 16);
+      // jump (instantly, no animation) to the first real card, past the prepended clones
+      vreelRow.scrollLeft = CLONES * cardStep;
+    }
+    measure();
+    window.addEventListener('resize', measure);
+
+    function rewrap(){
+      if(!cardStep) return;
+      const index = Math.round(vreelRow.scrollLeft / cardStep);
+      if(index < CLONES){
+        vreelRow.scrollLeft += N * cardStep;
+      } else if(index >= CLONES + N){
+        vreelRow.scrollLeft -= N * cardStep;
+      }
+    }
+    let scrollEndTimer = null;
+    vreelRow.addEventListener('scroll', ()=>{
+      clearTimeout(scrollEndTimer);
+      scrollEndTimer = setTimeout(rewrap, 80);
+    }, { passive:true });
+    // Safari/Chrome modern: fires reliably once momentum scrolling fully stops
+    vreelRow.addEventListener('scrollend', ()=>{
+      clearTimeout(scrollEndTimer);
+      rewrap();
+    }, { passive:true });
+
+    const vreelObs = new IntersectionObserver((entries)=>{
+      entries.forEach(entry=>{
+        const vid = entry.target.querySelector('video');
+        if(!vid) return;
+        if(entry.isIntersecting && entry.intersectionRatio > 0.6){
+          vid.play().catch(()=>{});
+          entry.target.classList.remove('paused');
+        } else {
+          vid.pause();
+        }
+      });
+    }, { threshold:[0, 0.6, 1], root: vreelRow });
+
+    allCards().forEach(card=>{
+      vreelObs.observe(card);
+      const vid = card.querySelector('video');
+      const muteBtn = card.querySelector('.vreel-mute');
+
+      card.addEventListener('click', ()=>{
+        if(vid.paused){ vid.play().catch(()=>{}); card.classList.remove('paused'); }
+        else { vid.pause(); card.classList.add('paused'); }
+      });
+
+      muteBtn.addEventListener('click', (e)=>{
+        e.stopPropagation();
+        vid.muted = !vid.muted;
+        muteBtn.innerHTML = vid.muted
+          ? '<svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M19 5a13 13 0 0 1 0 14M15.5 8.5a6.5 6.5 0 0 1 0 7"/></svg>'
+          : '<svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>';
+      });
+    });
+
+    // ===== 3D coverflow effect while swiping (optimized: no per-frame layout reads) =====
+    let vreelTicking = false;
+    let cardMeta = []; // cached {el, center} — recomputed only on measure/resize, not every scroll frame
+    function cacheCardPositions(){
+      const rowWidth = vreelRow.clientWidth;
+      cardMeta = allCards().map(card => ({
+        el: card,
+        center: card.offsetLeft + card.offsetWidth / 2
+      }));
+      return rowWidth;
+    }
+    function apply3D(){
+      const rowWidth = vreelRow.clientWidth;
+      const viewCenter = vreelRow.scrollLeft + rowWidth / 2;
+      for(let i=0; i<cardMeta.length; i++){
+        const { el, center } = cardMeta[i];
+        const dist = (center - viewCenter) / (rowWidth / 2);
+        const clamped = Math.max(-1.5, Math.min(1.5, dist));
+        const abs = Math.min(Math.abs(clamped), 1);
+        const rotateY = (clamped * -24).toFixed(2);
+        const scale = (1 - abs * 0.16).toFixed(3);
+        const translateZ = (-abs * 90).toFixed(1);
+        const opacity = (1 - abs * 0.4).toFixed(2);
+        el.style.transform = `translateZ(${translateZ}px) rotateY(${rotateY}deg) scale(${scale})`;
+        el.style.opacity = opacity;
+      }
+      vreelTicking = false;
+    }
+    cacheCardPositions();
+    apply3D();
+    vreelRow.addEventListener('scroll', ()=>{
+      if(!vreelTicking){
+        requestAnimationFrame(apply3D);
+        vreelTicking = true;
+      }
+    }, { passive:true });
+    window.addEventListener('resize', ()=>{ cacheCardPositions(); apply3D(); });
+  }
+
+  // ===== virtual showroom =====
+  (function(){
+    const rooms = [
+      "https://images.unsplash.com/photo-1755288556391-c4911fa13627?fm=jpg&q=70&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1764076327046-fe35f955cba1?fm=jpg&q=70&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1615529182904-14819c35db37?fm=jpg&q=70&w=1600&auto=format&fit=crop"
+    ];
+    const popup = document.getElementById('showroomPopup');
+    const openBtn = document.getElementById('openShowroomBtn');
+    const closeBtn = document.getElementById('showroomClose');
+    const grid = document.getElementById('showroomGrid');
+    const fullscreen = document.getElementById('roomFullscreen');
+    const fullscreenImg = document.getElementById('roomFullscreenImg');
+    const backBtn = document.getElementById('roomBack');
+    if(!popup || !openBtn) return;
+
+    function openPopup(){
+      popup.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closePopup(){
+      popup.classList.remove('open');
+      document.body.style.overflow = '';
+      showGrid();
+    }
+    function showRoom(i){
+      fullscreenImg.src = rooms[i];
+      grid.style.display = 'none';
+      fullscreen.classList.add('open');
+    }
+    function showGrid(){
+      grid.style.display = '';
+      fullscreen.classList.remove('open');
+    }
+
+    openBtn.addEventListener('click', openPopup);
+    closeBtn.addEventListener('click', closePopup);
+    popup.addEventListener('click', (e)=>{ if(e.target === popup) closePopup(); });
+    backBtn.addEventListener('click', showGrid);
+    document.querySelectorAll('[data-room-btn]').forEach(btn=>{
+      btn.addEventListener('click', ()=>showRoom(parseInt(btn.dataset.roomBtn, 10)));
+    });
+    document.addEventListener('keydown', (e)=>{
+      if(e.key === 'Escape' && popup.classList.contains('open')) closePopup();
+    });
+  })();
+
+  const visitTabs = document.getElementById('visitTabs');
+  if(visitTabs){
+    const tabs = visitTabs.querySelectorAll('.visit-tab');
+    const panels = document.querySelectorAll('.visit-panel');
+    tabs.forEach(tab=>{
+      tab.addEventListener('click', ()=>{
+        const target = tab.dataset.panel;
+        tabs.forEach(t=>t.classList.toggle('active', t===tab));
+        panels.forEach(p=>p.classList.toggle('active', p.dataset.panel===target));
+      });
+    });
+  }
+
+  // ===== 3D tilt on hover (cards) =====
+  if(window.matchMedia('(hover: hover) and (pointer: fine)').matches){
+    document.querySelectorAll('.g-tile, .best-card, .visit-map').forEach(el=>{
+      el.addEventListener('mousemove', (e)=>{
+        const r = el.getBoundingClientRect();
+        const px = (e.clientX - r.left) / r.width - 0.5;
+        const py = (e.clientY - r.top) / r.height - 0.5;
+        el.style.transform = `perspective(900px) rotateX(${(-py*12).toFixed(2)}deg) rotateY(${(px*12).toFixed(2)}deg) scale3d(1.04,1.04,1.04)`;
+        el.style.boxShadow = `${(-px*20).toFixed(1)}px ${(20-py*10).toFixed(1)}px 34px rgba(62,42,30,0.22)`;
+      });
+      el.addEventListener('mouseleave', ()=>{
+        el.style.transform = '';
+        el.style.boxShadow = '';
+      });
+    });
+  }
+
+  // ===== our-story: 3D card tilt + number counters =====
+  (function(){
+    const storyCard = document.querySelector('.story-card');
+    if(storyCard && window.matchMedia('(hover: hover) and (pointer: fine)').matches){
+      storyCard.addEventListener('mousemove', (e)=>{
+        const r = storyCard.getBoundingClientRect();
+        const x = e.clientX - r.left, y = e.clientY - r.top;
+        const cx = r.width/2, cy = r.height/2;
+        const rotateX = ((y - cy) / cy) * -8;
+        const rotateY = ((x - cx) / cx) * 10;
+        storyCard.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+      });
+      storyCard.addEventListener('mouseleave', ()=>{
+        storyCard.style.transform = 'rotateX(0deg) rotateY(0deg)';
+      });
+    }
+
+    const counters = document.querySelectorAll('.story-stat [data-count]');
+    if(counters.length){
+      const counterObs = new IntersectionObserver((entries)=>{
+        entries.forEach(entry=>{
+          if(!entry.isIntersecting) return;
+          const el = entry.target;
+          const target = Number(el.dataset.count);
+          const duration = 1500;
+          const increment = target / (duration / 16);
+          let current = 0;
+          (function step(){
+            current += increment;
+            if(current < target){
+              el.textContent = Math.floor(current) + '+';
+              requestAnimationFrame(step);
+            } else {
+              el.textContent = target + '+';
+            }
+          })();
+          counterObs.unobserve(el);
+        });
+      }, { threshold: 0.8 });
+      counters.forEach(c=>counterObs.observe(c));
+    }
+  })();
+
+  // ===== flip category cards =====
+  (function(){
+    document.querySelectorAll('[data-flip-link]').forEach(btn=>{
+      btn.addEventListener('click', (e)=>{
+        e.stopPropagation();
+        window.location.href = `category.html?name=${encodeURIComponent(btn.dataset.flipLink)}`;
+      });
+    });
+    if(window.matchMedia('(hover: none)').matches){
+      document.querySelectorAll('[data-flip-card]').forEach(card=>{
+        card.addEventListener('click', (e)=>{
+          if(e.target.closest('button')) return;
+          card.classList.toggle('flipped');
+        });
+      });
+    }
+  })();
+
+  // ===== page load animation =====
+  (function(){
+    const loader = document.getElementById('loader');
+    if(!loader) return;
+    let hidden = false;
+    function hideLoader(){
+      if(hidden) return;
+      hidden = true;
+      loader.classList.add('hidden');
+    }
+    window.addEventListener('load', hideLoader);
+    setTimeout(hideLoader, 3000); // safety net in case 'load' never fires
+  })();
+
+  // ===== limited time offer countdown =====
+  (function(){
+    const countdownEl = document.getElementById('countdown');
+    if(!countdownEl) return;
+    const offerDate = new Date("August 30, 2026 23:59:59").getTime();
+    function pad(n){ return String(n).padStart(2,'0'); }
+    function tick(){
+      const distance = offerDate - Date.now();
+      if(distance <= 0){
+        countdownEl.textContent = "Offer Ended";
+        clearInterval(timer);
+        return;
+      }
+      const days = Math.floor(distance/(1000*60*60*24));
+      const hours = Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+      const minutes = Math.floor((distance%(1000*60*60))/(1000*60));
+      const seconds = Math.floor((distance%(1000*60))/1000);
+      countdownEl.innerHTML =
+        `${days}<span class="unit">d</span> ${pad(hours)}<span class="unit">h</span> ${pad(minutes)}<span class="unit">m</span> ${pad(seconds)}<span class="unit">s</span>`;
+    }
+    tick();
+    const timer = setInterval(tick, 1000);
+  })();
+
+
+  const burger = document.getElementById('burgerBtn');
+  const mobileNav = document.getElementById('mobileNav');
+  const scrim = document.getElementById('navScrim');
+  function closeMenu(){
+    burger.classList.remove('open'); burger.setAttribute('aria-expanded','false');
+    mobileNav.classList.remove('open'); scrim.classList.remove('open');
+    document.body.style.overflow='';
+  }
+  function toggleMenu(){
+    const isOpen = mobileNav.classList.toggle('open');
+    burger.classList.toggle('open', isOpen);
+    burger.setAttribute('aria-expanded', isOpen);
+    scrim.classList.toggle('open', isOpen);
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+  }
+  burger.addEventListener('click', toggleMenu);
+  scrim.addEventListener('click', closeMenu);
+  mobileNav.querySelectorAll('a').forEach(a=>a.addEventListener('click', closeMenu));
+
+  const categoriesCaret = document.getElementById('categoriesCaret');
+  const categoriesSub = document.getElementById('categoriesSub');
+  if(categoriesCaret && categoriesSub){
+    categoriesCaret.addEventListener('click', (e)=>{
+      e.preventDefault();
+      e.stopPropagation();
+      const isOpen = categoriesSub.classList.toggle('open');
+      categoriesCaret.classList.toggle('open', isOpen);
+      categoriesCaret.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  }
+  const mobileNavClose = document.getElementById('mobileNavClose');
+  if(mobileNavClose) mobileNavClose.addEventListener('click', closeMenu);
+
+  const imageStripSwiper = new Swiper(".hero-slider", {
+    loop: true,
+    autoplay: { delay: 3000, disableOnInteraction: false },
+    pagination: { el: ".image-strip-pagination", clickable: true },
+    speed: 800
+  });
+
+  const offers = [
+    "🎉 Visit our showroom in Tiruchirappalli",
+    "🛋️ Custom Orders Welcome",
+    "🚚 Free Delivery in Tiruchirappalli",
+    "📐 Made to Order — Any Size",
+    "💬 Message Us on WhatsApp"
+  ];
+  let offerIndex = 0;
+  const offerText = document.getElementById('offerText');
+  function renderOffer(){
+    offerText.textContent = offers[offerIndex];
+  }
+  function changeOffer(){
+    offerText.classList.add('fading');
+    setTimeout(()=>{
+      offerIndex = (offerIndex + 1) % offers.length;
+      renderOffer();
+      offerText.classList.remove('fading');
+    }, 200);
+  }
+  function prevOffer(){
+    offerText.classList.add('fading');
+    setTimeout(()=>{
+      offerIndex = (offerIndex - 1 + offers.length) % offers.length;
+      renderOffer();
+      offerText.classList.remove('fading');
+    }, 200);
+  }
+  let offerTimer = setInterval(changeOffer, 3000);
+  function restartOfferTimer(){
+    clearInterval(offerTimer);
+    offerTimer = setInterval(changeOffer, 3000);
+  }
+  document.getElementById('offerPrev').onclick = () => { prevOffer(); restartOfferTimer(); };
+  document.getElementById('offerNext').onclick = () => { changeOffer(); restartOfferTimer(); };
+</script>
+
+<div class="floating-buttons">
+  <a href="https://wa.me/919842493451" class="float whatsapp" aria-label="Message on WhatsApp">💬</a>
+  <a href="tel:+919842493451" class="float call" aria-label="Call the showroom">📞</a>
+</div>
+
+</body>
+</html>
